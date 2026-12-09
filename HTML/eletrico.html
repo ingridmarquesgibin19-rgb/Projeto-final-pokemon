@@ -8,6 +8,8 @@
 </head>
 <body>
 
+    <!-- CABEÇALHO -->
+
 <header class="navbar">
 
     <div class="logo">
@@ -16,15 +18,72 @@
     </div>
 
     <nav>
-        <a href="index.html">Início</a>
-        <a href="fogo.html">Fogo</a>
-        <a href="agua.html" class="ativo">Água</a>
-        <a href="fada.html">Fada</a>
-        <a href="eletrico.html">Elétrico</a>
-        <a href="equipe.html">Equipe</a>
+        <a href="../HTML/index.html">Início</a>
+        <a href="../HTML/fogo.html">Fogo</a>
+        <a href="../HTML/agua.html">Água</a>
+        <a href="../HTML/fada.html">Fada</a>
+        <a href="../HTML/eletrico.html" class="ativo">Elétrico</a>
+        <a href="../HTML/equipe.html">Equipe</a>
     </nav>
 
 </header>
+
+
+
+  <!-- BANNER PRINCIPAL -->
+
+  <section class="banner">
+        <div class="banner-texto">
+            <span class="subtitulo">PokéCollection</span>
+
+            <h1>COLEÇÃO ELETRICO</h1>
+            <p>
+                Explore o universo dos Pokémon elétricos!
+                Descubra criaturas incríveis que dominam
+                os campos de batalha com eletricidade do mundo Pokémon.
+            </p>
+
+        </div>
+
+        <div class="banner-imagem">
+            <img
+                src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" 
+                 alt="Pikachu">
+        </div>
+
+</section>
+
+
+
+        <!-- COLEÇÃO DE POKÉMON -->
+
+        <section class="colecao">
+
+            <div class="titulo-colecao">
+
+                <h2>Conheça os Pokémon desta coleção!</h2>
+
+            </div>
+
+            <!-- MENSAGEM DE CARREGAMENTO -->
+
+            <p id="carregando">
+                Carregando Pokémon...
+            </p>
+
+
+            <!-- MENSAGEM DE ERRO -->
+            <p id="erro"></p>
+
+            <!-- CARDS GERADOS PELO JAVASCRIPT -->
+
+            <div id="lista-pokemon" class="grid-pokemon">
+
+            </div>
+
+        </section>
+
+    </main>
 
 
 
