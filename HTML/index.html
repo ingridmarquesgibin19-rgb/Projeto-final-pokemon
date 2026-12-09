@@ -5,7 +5,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>PokéCards TCG</title>
 
     <link rel="stylesheet" href="../CSS/style.css">
@@ -53,78 +52,93 @@
 
         </section>
 
-        <!-- APRESENTAÇÃO -->
-        <section class="apresentacao">
-
-            <header>
-                <h2>Conheça o projeto</h2>
-            </header>
-
-            <p>
-                O PokéCollection é um site criado para explorar
-                o universo Pokémon por meio de coleções organizadas
-                por elementos. Aqui você pode conhecer diferentes
-                Pokémon e suas características.
-            </p>
-
-        </section>
 
         <!-- COLEÇÕES -->
-        <section class="colecoes">
+        <section class="colecoes" id="colecoes">
 
-            <header>
+            <header class="colecoes-titulo">
                 <h2>Explore nossas coleções</h2>
-
                 <p class="descricao-colecoes">
-                    Escolha um elemento e descubra seus Pokémon favoritos!
+                    Escolha seu elemento favorito e descubra novos Pokémon!
                 </p>
             </header>
 
-            <section class="colecoes-container" aria-label="Coleções de Pokémon">
+            <section class="colecoes-container">
 
-                <a href="fogo.html" class="card fogo">
-                    <img src="../img/fogo.png" alt="Coleção de Pokémon de fogo">
-                    <h3>Fogo</h3>
-                    <p>Pokémon do elemento fogo.</p>
-                </a>
+                <article class="card fogo">
+                    <img src="../img/fogo.png" alt="Pokémon do tipo fogo">
 
-                <a href="agua.html" class="card agua">
-                    <img src="../img/agua.png" alt="Coleção de Pokémon de água">
-                    <h3>Água</h3>
-                    <p>Pokémon do elemento água.</p>
-                </a>
+                    <section class="card-conteudo">
+                        <h3>FOGO</h3>
+                        <p>Pokémon poderosos do elemento fogo.</p>
+                        <a href="fogo.html" class="botao-card">Conhecer coleção</a>
+                    </section>
+                </article>
 
-                <a href="fada.html" class="card fada">
-                    <img src="../img/fada.png" alt="Coleção de Pokémon do tipo fada">
-                    <h3>Fada</h3>
-                    <p>Pokémon do tipo fada.</p>
-                </a>
+                <article class="card agua">
+                    <img src="../img/agua.png" alt="Pokémon do tipo água">
 
-                <a href="eletrico.html" class="card eletrico">
-                    <img src="../img/pikachu.png" alt="Coleção de Pokémon elétricos">
-                    <h3>Elétrico</h3>
-                    <p>Pokémon do elemento elétrico.</p>
-                </a>
+                    <section class="card-conteudo">
+                        <h3>ÁGUA</h3>
+                        <p>Explore o universo dos Pokémon aquáticos.</p>
+                        <a href="agua.html" class="botao-card">Conhecer coleção</a>
+                    </section>
+                </article>
+
+                <article class="card fada">
+                    <img src="../img/fada.png" alt="Pokémon do tipo fada">
+
+                    <section class="card-conteudo">
+                        <h3>FADA</h3>
+                        <p>Conheça os Pokémon do tipo fada.</p>
+                        <a href="fada.html" class="botao-card">Conhecer coleção</a>
+                    </section>
+                </article>
+
+                <article class="card eletrico">
+                    <img src="../img/pikachu.png" alt="Pokémon do tipo elétrico">
+
+                    <section class="card-conteudo">
+                        <h3>ELÉTRICO</h3>
+                        <p>Descubra os Pokémon elétricos.</p>
+                        <a href="eletrico.html" class="botao-card">Conhecer coleção</a>
+                    </section>
+                </article>
 
             </section>
 
         </section>
 
-        <!-- SOBRE A API E OBJETIVO -->
+        <!-- SOBRE O PROJETO -->
         <section class="sobre-api">
 
-            <header>
-                <h2>Sobre o projeto</h2>
-            </header>
+            <div class="sobre-conteudo">
 
-            <p>
-                O PokéCards TCG tem como objetivo desenvolver um portal web interativo que utiliza a
-                PokéAPI para apresentar informações sobre Pokémon em formato de cartas colecionáveis.
-                O projeto permite explorar diferentes categorias elementais e conhecer as
-                características de cada personagem. Para isso, utilizamos HTML5,
-                CSS3 e JavaScript, integrando os conhecimentos adquiridos durante o curso em desenvolvimento
-                web, consumo de APIs e trabalho em equipe.
-            </p>
+                <span class="sobre-subtitulo">POKÉCOLLECTION</span>
+
+                <h2>Sobre o Projeto</h2>
+
+                <p>
+                    O PokéCards TCG tem como objetivo desenvolver um portal
+                    web interativo que utiliza a PokéAPI para apresentar
+                    informações sobre Pokémon em formato de cartas
+                    colecionáveis.
+
+                    O projeto permite explorar diferentes categorias
+                    elementais e conhecer as características de cada
+                    personagem.
+
+                    Para isso, utilizamos HTML5, CSS3 e JavaScript,
+                    integrando os conhecimentos adquiridos durante o curso
+                    em desenvolvimento web, consumo de APIs e trabalho
+                    em equipe.
+                </p>
+
+            </div>
+
+            <figure class="sobre-imagem">
+                <img src="../img/sobre.png" alt="Pokémon representando o projeto">
+            </figure>
 
         </section>
 
@@ -150,5 +164,4 @@
     </footer>
 
 </body>
-
 </html>
