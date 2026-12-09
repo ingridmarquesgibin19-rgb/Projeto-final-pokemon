@@ -56,6 +56,7 @@ body {
     width: 45px;
     height: 45px;
     object-fit: contain;
+    border-radius: 50%;
 }
 
 .pokebola {
@@ -95,8 +96,8 @@ nav a.ativo {
 
     background: linear-gradient(
         120deg,
-        #D9F2FC,
-         #ffffff
+        #ffffff,
+         #D9F2FC
     );
 
     border-bottom: 2px solid #2196D2;

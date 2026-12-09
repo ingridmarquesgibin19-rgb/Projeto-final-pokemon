@@ -82,7 +82,7 @@ function criarCarta(pokemon) {
         `;
 
     }).join("");
-    
+
 
     // RETORNAR A CARTA
 
