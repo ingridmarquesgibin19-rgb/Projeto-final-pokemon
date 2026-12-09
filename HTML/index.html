@@ -14,52 +14,51 @@
 
 <body>
 
-  <!-- CABEÇALHO -->
+    <!-- CABEÇALHO -->
     <header class="navbar">
 
+        <a href="index.html" class="logo">
+            <img src="../img/poké.png" alt="Logo PokéCollection">
+            <span>PokéCollection</span>
+        </a>
 
-    <div class="logo">
-        <img src="../IMG/poké.png" alt="Logo PokéCollection">
-        <h2>PokéCollection</h2>
-    </div>
+        <nav aria-label="Menu principal">
+            <a href="index.html" class="ativo">Início</a>
+            <a href="fogo.html">Fogo</a>
+            <a href="agua.html">Água</a>
+            <a href="fada.html">Fada</a>
+            <a href="eletrico.html">Elétrico</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
 
-
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="fogo.html">Fogo</a>
-        <a href="agua.html" class="ativo">Água</a>
-        <a href="fada.html">Fada</a>
-        <a href="eletrico.html">Elétrico</a>
-        <a href="equipe.html">Equipe</a>
-    </nav>
-
-</header>
+    </header>
 
     <main>
 
         <!-- BANNER -->
         <section class="banner">
 
-            <div class="banner-texto">
-                <h1>Bem-vindo ao PokéColletion !</h1>
+            <header class="banner-texto">
+                <h1>Bem-vindo ao PokéCollection!</h1>
 
                 <p>
                     Explore o universo Pokémon e descubra
                     diferentes coleções de cartas.
                 </p>
-            </div>
+            </header>
 
-            <div class="banner-imagem">
-                <img src="../img/pokemon.banner.png" alt="Pokémon">
-            </div>
+            <figure class="banner-imagem">
+                <img src="../img/pokemon banner.png" alt="Imagem do universo Pokémon">
+            </figure>
 
         </section>
-
 
         <!-- APRESENTAÇÃO -->
         <section class="apresentacao">
 
-            <h2>Conheça o projeto</h2>
+            <header>
+                <h2>Conheça o projeto</h2>
+            </header>
 
             <p>
                 O PokéCollection é um site criado para explorar
@@ -70,69 +69,86 @@
 
         </section>
 
-
         <!-- COLEÇÕES -->
         <section class="colecoes">
 
-            <h2>Explore nossas coleções</h2>
+            <header>
+                <h2>Explore nossas coleções</h2>
 
-            <p class="descricao-colecoes">
-                Escolha um elemento e descubra seus Pokémon favoritos!
-            </p>
+                <p class="descricao-colecoes">
+                    Escolha um elemento e descubra seus Pokémon favoritos!
+                </p>
+            </header>
 
-            <div class="colecoes-container">
+            <section class="colecoes-container" aria-label="Coleções de Pokémon">
 
-                <a href="pages/fogo.html" class="card fogo">
-                  <img src="../img/fogo.png" alt="Pokémon">
+                <a href="fogo.html" class="card fogo">
+                    <img src="../img/fogo.png" alt="Coleção de Pokémon de fogo">
                     <h3>Fogo</h3>
                     <p>Pokémon do elemento fogo.</p>
                 </a>
 
-                <a href="pages/agua.html" class="card agua">
-                  <img src="../img/agua.png" alt="Pokémon">
+                <a href="agua.html" class="card agua">
+                    <img src="../img/agua.png" alt="Coleção de Pokémon de água">
                     <h3>Água</h3>
                     <p>Pokémon do elemento água.</p>
                 </a>
 
-                <a href="pages/fada.html" class="card fada">
-                   <img src="../img/fada.png" alt="Pokémon">
+                <a href="fada.html" class="card fada">
+                    <img src="../img/fada.png" alt="Coleção de Pokémon do tipo fada">
                     <h3>Fada</h3>
                     <p>Pokémon do tipo fada.</p>
                 </a>
 
-                <a href="pages/eletrico.html" class="card eletrico">
-                  <img src="../img/pikachu.png" alt="Pokémon">
+                <a href="eletrico.html" class="card eletrico">
+                    <img src="../img/pikachu.png" alt="Coleção de Pokémon elétricos">
                     <h3>Elétrico</h3>
                     <p>Pokémon do elemento elétrico.</p>
                 </a>
 
-            </div>
+            </section>
 
         </section>
 
-
-        <!-- SEÇÃO 4: SOBRE A API -->
+        <!-- SOBRE A API E OBJETIVO -->
         <section class="sobre-api">
 
-            <h2>Sobre a PokéAPI</h2>
+            <header>
+                <h2>Sobre o projeto</h2>
+            </header>
 
             <p>
-                Para desenvolver o projeto, utilizamos a PokéAPI,
-                uma API pública que disponibiliza informações sobre
-                Pokémon. Os dados são recebidos no formato JSON,
-                por meio de requisições HTTP, utilizando JavaScript.
+                O PokéCards TCG tem como objetivo desenvolver um portal web interativo que utiliza a
+                PokéAPI para apresentar informações sobre Pokémon em formato de cartas colecionáveis.
+                O projeto permite explorar diferentes categorias elementais e conhecer as
+                características de cada personagem. Para isso, utilizamos HTML5,
+                CSS3 e JavaScript, integrando os conhecimentos adquiridos durante o curso em desenvolvimento
+                web, consumo de APIs e trabalho em equipe.
             </p>
-
-            <a href="https://pokeapi.co/" target="_blank">
-                Conheça a PokéAPI
-            </a>
 
         </section>
 
     </main>
 
     <!-- RODAPÉ -->
-    <div id="rodape"></div>
+    <footer class="rodape">
+
+        <section class="rodape-logo">
+            <h2>PokéCollection</h2>
+            <p>Explore o universo Pokémon!</p>
+        </section>
+
+        <section class="rodape-info">
+            <p>Desenvolvimento de Sistemas</p>
+            <p>Project Five</p>
+        </section>
+
+        <section class="rodape-direitos">
+            <p>© 2026 PokéCollection - Todos os direitos reservados.</p>
+        </section>
+
+    </footer>
 
 </body>
+
 </html>
