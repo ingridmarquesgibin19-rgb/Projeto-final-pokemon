@@ -89,7 +89,7 @@ nav a.ativo {
     font-weight: bold;
 }
 
-/* BANNER */
+/* banner */
 
 .banner {
     min-height: 330px;
@@ -155,7 +155,7 @@ nav a.ativo {
     filter: drop-shadow(0 8px 10px #2196D255);
 }
 
-/* CONTEÚDO */
+/* conteudo */
 
 .container {
     max-width: 1200px;
@@ -178,7 +178,7 @@ nav a.ativo {
     color: #65758A;
 }
 
-/* MENSAGEM DE CARREGAMENTO */
+/* mensagem de carregamento */
 
 .mensagem {
     text-align: center;
@@ -192,7 +192,7 @@ nav a.ativo {
     color: #C0392B;
 }
 
-/* GRID DE CARTAS */
+/* grid de cartas */
 
 .pokemon-grid {
     display: grid;
@@ -201,7 +201,7 @@ nav a.ativo {
     gap: 24px;
 }
 
-/* CARTAS POKÉMON */
+/* cartas pokemon */
 
 .carta {
     width: 260px;
@@ -230,7 +230,7 @@ nav a.ativo {
     box-shadow: 0 7px 16px #202B4325;
 }
 
-/* NÚMERO */
+/* numero */
 
 .numero {
     text-align: left;
@@ -240,7 +240,7 @@ nav a.ativo {
     color: #1687BD;
 }
 
-/* NOME */
+/* nome */
 
 .carta h3 {
     font-family: Arial, sans-serif;
@@ -249,7 +249,7 @@ nav a.ativo {
     margin-bottom: 5px;
 }
 
-/* IMAGEM */
+/* imagem */
 
 .imagem-pokemon {
     width: 175px;
@@ -261,7 +261,7 @@ nav a.ativo {
     display: block;
 }
 
-/* TIPOS */
+/* tipos */
 
 .badges {
     display: flex;
@@ -282,7 +282,7 @@ nav a.ativo {
     border-radius: 20px;
 }
 
-/* INFORMAÇÕES */
+/* informaçoes */
 
 .informacoes {
     border-top: 1px solid #B9DDEB;
@@ -309,9 +309,8 @@ nav a.ativo {
     margin-bottom: 4px;
 }
 
-/* RODAPÉ */
+/* rodapé */
 
-/* ===== RODAPÉ ===== */
 
 
 .rodape {
@@ -361,7 +360,7 @@ nav a.ativo {
     text-align: right;
 }
 
-/* TABLETS */
+/* tablets */
 
 @media (max-width: 900px) {
 
@@ -373,9 +372,9 @@ nav a.ativo {
         width: 190px;
     }
 
-}
 
-/* CELULARES */
+
+/* celulares */
 
 @media (max-width: 650px) {
 
@@ -400,4 +399,5 @@ nav a.ativo {
         grid-template-columns: 260px;
     }
 
+}
 }
